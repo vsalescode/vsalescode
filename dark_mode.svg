@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,'Courier New',monospace" width="1062px" height="536px" font-size="15px">
+<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,'Courier New',monospace" width="1028px" height="498px" font-size="15px">
 <style>
 .key {fill: #ffa657;}
 .value {fill: #a5d6ff;}
@@ -7,55 +7,71 @@
 .text {fill: #c9d1d9;}
 text, tspan {white-space: pre;}
 </style>
-<rect width="1062px" height="536px" fill="#161b22" rx="15"/>
-<text x="20" y="36" fill="#b893ff" class="ascii" xml:space="preserve">
-<tspan x="20" y="36">                    &gt;|_fU0). l[}}}Uuud}</tspan>
-<tspan x="20" y="56">                 ^,"vn]]]&lt;":;,^'',:,&lt;ft&gt;{&gt;</tspan>
-<tspan x="20" y="76">               '{X1&gt;,':',  .,"         '1c?,</tspan>
-<tspan x="20" y="96">               tu}, "?(frnuxt[-?-~&gt;I,^.   I[n .</tspan>
-<tspan x="20" y="116">              jb! &gt;xwM&amp;%%88&amp;obpwm0Cvt?l,'.  xL</tspan>
-<tspan x="20" y="136">             |&amp;j!xb&amp;%B@$@%%8#hbpqmOUcf1-&lt;I  ;pf</tspan>
-<tspan x="20" y="156">             bw!c&amp;%B@@$@B8WM#ohkbpZCcr/){[~" |$!</tspan>
-<tspan x="20" y="176">             dY]o8BBB$$$$$8#M#MW#hqQXnf/1[]&gt; ~&amp;_</tspan>
-<tspan x="20" y="196">             xjY8*ZLQLJULqka*a*d0z(}{{]+~-]}:+h"</tspan>
-<tspan x="20" y="216">            .Yvq&amp;k0CYX|-](Xq*dU}I,i[--~ili_]&gt;-m&gt;</tspan>
-<tspan x="20" y="236">            .dZo&amp;#qUU0r/nJo@$#U?~1cz?+i;!+??_&gt;L{</tspan>
-<tspan x="20" y="256">    .      . c#oWW&amp;8&amp;MM#&amp;$$@@#Q|(fL0LUXzvj)]_?O&lt;</tspan>
-<tspan x="20" y="276">   .         mo*&amp;B$$$@&amp;ao*ZmbU(]t1{0bdqOYj1]-~0_</tspan>
-<tspan x="20" y="296">    .       ;q0*8B$$$%kb8kCO0Xn+-({XdpQzr([?-iz1</tspan>
-<tspan x="20" y="316">           .  jh&amp;W&amp;Wom0mpdqq0QQf[]}[(xvj1?-?+!,</tspan>
-<tspan x="20" y="336">              }w#WMMoL(/XJ00Ucuf[&lt;l!--xj1]?]i{l</tspan>
-<tspan x="20" y="356">              :jhWMW&amp;hqW&amp;*hqUzcn|{})fcvt1]?~+_</tspan>
-<tspan x="20" y="376">               .rq**ohoW888W*kmQYn/}[11?-_~:+&lt;</tspan>
-<tspan x="20" y="396">             I+{"_nQZJJO0do#obwUr1-!;;IlI;". &gt;[:</tspan>
-<tspan x="20" y="416">       "&gt;])ttnJ("',?/f(1~&gt;-[[[[+;  .^,,".    ^fxvr/]&gt;^</tspan>
-<tspan x="20" y="436"> ^;~}|fjf(?&gt;:";^,:^':i+[[-_}-+&gt;I,""^^'         ";&lt;)frnx|{-</tspan>
-<tspan x="20" y="456">]1{]?&lt;;^  '^,","^","'.  "";ilI:^'                     :&lt;}(</tspan>
-<tspan x="20" y="476">lI,''^^"",,,:,";"""^^''.</tspan>
-<tspan x="20" y="496">^"^",,",:,,:;,^;;",:,"^^^'''..</tspan>
+<rect width="1028px" height="498px" fill="#161b22" rx="15"/>
+<text x="22" y="34" fill="#b893ff" font-size="10px" class="ascii" xml:space="preserve">
+<tspan x="22" y="34">                              dml ix*    LzOncmvl =YOQO</tspan>
+<tspan x="22" y="45">                         YtZZCjxuZ               kbdY~ t</tspan>
+<tspan x="22" y="56">                        J,nppa                        hcx*#</tspan>
+<tspan x="22" y="67">                    p   b*   *  *    #o                   Z=xa</tspan>
+<tspan x="22" y="78">                   YnCbo  #o   k*                          pt;m</tspan>
+<tspan x="22" y="89">                  !=La#     #                                 mm</tspan>
+<tspan x="22" y="100">                zfvh           *hbbpkba#                        wcq</tspan>
+<tspan x="22" y="111">                xZ       hLcx1li=+++!i1nYJLQQL0Zqph              z;k</tspan>
+<tspan x="22" y="122">              aYlh     pcl-;:::::;:::-~==!l111frrnYQwk*           Lf</tspan>
+<tspan x="22" y="133">              c;'L   kzi~;:,,:::::;:;-~!!il|l|1ffrvzJ0qk#         k |o</tspan>
+<tspan x="22" y="144">             m!;0#  01+;;:,'''.'',,,,:-+!iiii||1tfncuJZpbo#        =t</tspan>
+<tspan x="22" y="155">            o, u *hn+;;;,'''.  ..','',;-+==lll|1tjnzYL0mwdhoo      b,1*</tspan>
+<tspan x="22" y="166">            a'=dbhL+;:,,,'''..''',,,,:;-~~=iil1|tjxcJLL0Zqpddk*     r n</tspan>
+<tspan x="22" y="177">            x fkk0i;:,'''.'.'''',:;;-~--~++++!!i|tjnzJL0Zwwqpbb*    L l</tspan>
+<tspan x="22" y="188">            x Yaan;::,''...    .',:;~~-~~~--~~+!ltfxzJQOmmwpdbbk    d :</tspan>
+<tspan x="22" y="199">            d,nkbl:;:,'...       .',--:--;::;-=i|txvzCQQ0Zwpdbkko   k'i</tspan>
+<tspan x="22" y="210">            J'Y*z;;;,.:il+~;,''.  .:;,:--::;-=!|1jnczJJQOZmpdkkkba  k:t</tspan>
+<tspan x="22" y="221">            htL*l;;:iJOmmppbakpQvt!-;:-~++~=l1tzmba*        hbbbbd  h u</tspan>
+<tspan x="22" y="232">             zQd=;;~nn|=;-=lru0dohOuvfi!l|1cmba    *bpdka#   okbkd  p'Q</tspan>
+<tspan x="22" y="243">            b+nZ-;;==~+ljvucYQZOunnnj|==|rYwa  *akq0QQZqdkhao*ahkba J:u</tspan>
+<tspan x="22" y="254">            : Zv;;;~lxQboqYb   phwC|;'..~1Yb     Ock         #oakkk o0lO</tspan>
+<tspan x="22" y="265">            Q'Y1;;::~l|xxt!jJQJYLut-,' .;ivqo hqLvfLbkdh     *kkhhb #Cu*</tspan>
+<tspan x="22" y="276">            b f!;::;~~~~~+!=itnxl;,''':;+1uZmmOJncuYJ0wdkhhkdpppbhh p=~*</tspan>
+<tspan x="22" y="287">             :|=-;;;;;;;::-~+-;:'..,:::;+|zmppwLcrjrncczzzuuJQZpdkhaar|</tspan>
+<tspan x="22" y="298">            #,!=~:,','',:::::::,',;:,. .-ijQpmqkCf1|1111tffnYQmpbkhhkuv</tspan>
+<tspan x="22" y="309">            k i=-:,,..  ..'',;~=;..,-;-!tn0qLzCpbJf|il|1tfxzCOwdbkka xl</tspan>
+<tspan x="22" y="320">            n f+;::'..    .,-=|1;!CqqmzYph   h0Oo Ctiil|fjnJLOmdkkhh t~</tspan>
+<tspan x="22" y="331">             ,v!;:,'.     .;+|1+-1Ynl=itYOwaokwkohCtill1xvzJOmqbkkka*q~J</tspan>
+<tspan x="22" y="342">            mju1-:,,,'.. .,+|1-''':-!|txf=rZoowLCYcr|ltrzYC0wdbbkkh #QY#</tspan>
+<tspan x="22" y="353">              Jj~:;:,,,,,-!1l~:,,+1x1i|xt~=cmkahpZ0LYnrvYCQmdkkkkko</tspan>
+<tspan x="22" y="364">              Ofi;;;;:;~=lrrfxvuztii!+lttzCJL0qko#  *hmJCQZpkhhkkk*</tspan>
+<tspan x="22" y="375">              hnl-;:,;;-+irYpaqJzcvcCQ0Zwkbdo**#       mJ0Zqbkkbbk# Q*</tspan>
+<tspan x="22" y="386">              kct+;;:;;::;tJqpLnvvrtilfrjtfnJZko  *dZqpLYLOwdbkbbh hC*</tspan>
+<tspan x="22" y="397">               mv!--;;;:,,~tr=:,;-~+=!trrnvY0qpdbbpO0JuzJQOwpbkkko b*</tspan>
+<tspan x="22" y="408">                0t+-;-;::;~i=;,,:;~=|xYQQZ0QOmwppqqwwLzuL0Zqbkhha  q</tspan>
+<tspan x="22" y="419">                 C!~----~~~=~;;;;-~+ilttfxcccuLZZwpdpZQQmqdkhkho  L0</tspan>
+<tspan x="22" y="430">                 dYj!~~~++=!=~-;;,,,'',:;+!1jnzJ0wdddbdpdkhaaaa*   p</tspan>
+<tspan x="22" y="441">                   mx1li!i|1|+~;;:''.',;~=ltxcYL0mkoo****#**o</tspan>
+<tspan x="22" y="452">                wo *q0ujtjnuv11jti~+=~+il|fnuLOdka                  q</tspan>
+<tspan x="22" y="463">            qzj=j#   aZLJcJCQmmbwCQcxxncvcYLmb*                     o!nw</tspan>
 </text>
-<text x="526.5" y="36" fill="#c9d1d9" xml:space="preserve">
-<tspan x="526.5" y="36"><tspan class="key">joao-victor@vsalescode</tspan> <tspan class="cc">———————————————————————————————————————</tspan></tspan>
-<tspan x="526.5" y="56"></tspan>
-<tspan x="526.5" y="76"><tspan class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> .................................... </tspan><tspan class="value">Windows 11 · Docker</tspan></tspan>
-<tspan x="526.5" y="96"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc"> ............................. </tspan><tspan class="value">programando desde 2020</tspan></tspan>
-<tspan x="526.5" y="116"><tspan class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> ................................ </tspan><tspan class="value">Hiwis (estágio, 2026)</tspan></tspan>
-<tspan x="526.5" y="136"><tspan class="cc">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="cc"> .............................. </tspan><tspan class="value">Java 21 · Spring Boot</tspan></tspan>
-<tspan x="526.5" y="156"><tspan class="cc">. </tspan><tspan class="key">IDE</tspan>:<tspan class="cc"> ............................................... </tspan><tspan class="value">VS Code</tspan></tspan>
-<tspan x="526.5" y="176"></tspan>
-<tspan x="526.5" y="196"><tspan class="cc">. </tspan><tspan class="key">Languages.Programming</tspan>:<tspan class="cc"> ....... </tspan><tspan class="value">Java, TypeScript, Python, SQL</tspan></tspan>
-<tspan x="526.5" y="216"><tspan class="cc">. </tspan><tspan class="key">Languages.Real</tspan>:<tspan class="cc"> ................ </tspan><tspan class="value">Português, Inglês, Espanhol</tspan></tspan>
-<tspan x="526.5" y="236"></tspan>
-<tspan x="526.5" y="256"><tspan class="cc">. </tspan><tspan class="key">Stack.Backend</tspan>:<tspan class="cc"> ............ </tspan><tspan class="value">Spring Boot, Node.js, PostgreSQL</tspan></tspan>
-<tspan x="526.5" y="276"><tspan class="cc">. </tspan><tspan class="key">Stack.Testes</tspan>:<tspan class="cc"> .................... </tspan><tspan class="value">JUnit, Testcontainers, CI</tspan></tspan>
-<tspan x="526.5" y="296"><tspan class="cc">. </tspan><tspan class="key">Status</tspan>:<tspan class="cc"> .................... </tspan><tspan class="value">disponível p/ estágio ou júnior</tspan></tspan>
-<tspan x="526.5" y="316"></tspan>
-<tspan x="526.5" y="336"><tspan class="cc">— </tspan><tspan class="text">Contato</tspan> <tspan class="cc">————————————————————————————————————————————————————</tspan></tspan>
-<tspan x="526.5" y="356"><tspan class="cc">. </tspan><tspan class="key">Email</tspan>:<tspan class="cc"> ................................ </tspan><tspan class="value">vsalescode@gmail.com</tspan></tspan>
-<tspan x="526.5" y="376"><tspan class="cc">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="cc"> ....................................... </tspan><tspan class="value">vsalescode</tspan></tspan>
-<tspan x="526.5" y="396"><tspan class="cc">. </tspan><tspan class="key">Portfólio</tspan>:<tspan class="cc"> ................. </tspan><tspan class="value">portfolio-vsalescode.vercel.app</tspan></tspan>
-<tspan x="526.5" y="416"></tspan>
-<tspan x="526.5" y="436"><tspan class="cc">— </tspan><tspan class="text">GitHub Stats</tspan> <tspan class="cc">———————————————————————————————————————————————</tspan></tspan>
-<tspan x="526.5" y="456"><tspan class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc"> ................. </tspan><tspan class="value">15</tspan><tspan class="cc"> | </tspan><tspan class="key">Commits</tspan>:<tspan class="cc"> .............. </tspan><tspan class="value">389+</tspan></tspan>
+<text x="492" y="34" fill="#c9d1d9" xml:space="preserve">
+<tspan x="492" y="34"><tspan class="key">joao-victor@vsalescode</tspan> <tspan class="cc">———————————————————————————————————————</tspan></tspan>
+<tspan x="492" y="54"></tspan>
+<tspan x="492" y="74"><tspan class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> .................................... </tspan><tspan class="value">Windows 11 · Docker</tspan></tspan>
+<tspan x="492" y="94"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc"> ............................. </tspan><tspan class="value">programando desde 2020</tspan></tspan>
+<tspan x="492" y="114"><tspan class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> ................................ </tspan><tspan class="value">Hiwis (estágio, 2026)</tspan></tspan>
+<tspan x="492" y="134"><tspan class="cc">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="cc"> .............................. </tspan><tspan class="value">Java 21 · Spring Boot</tspan></tspan>
+<tspan x="492" y="154"><tspan class="cc">. </tspan><tspan class="key">IDE</tspan>:<tspan class="cc"> ............................................... </tspan><tspan class="value">VS Code</tspan></tspan>
+<tspan x="492" y="174"></tspan>
+<tspan x="492" y="194"><tspan class="cc">. </tspan><tspan class="key">Languages.Programming</tspan>:<tspan class="cc"> ....... </tspan><tspan class="value">Java, TypeScript, Python, SQL</tspan></tspan>
+<tspan x="492" y="214"><tspan class="cc">. </tspan><tspan class="key">Languages.Real</tspan>:<tspan class="cc"> ................ </tspan><tspan class="value">Português, Inglês, Espanhol</tspan></tspan>
+<tspan x="492" y="234"></tspan>
+<tspan x="492" y="254"><tspan class="cc">. </tspan><tspan class="key">Stack.Backend</tspan>:<tspan class="cc"> ............ </tspan><tspan class="value">Spring Boot, Node.js, PostgreSQL</tspan></tspan>
+<tspan x="492" y="274"><tspan class="cc">. </tspan><tspan class="key">Stack.Testes</tspan>:<tspan class="cc"> .................... </tspan><tspan class="value">JUnit, Testcontainers, CI</tspan></tspan>
+<tspan x="492" y="294"><tspan class="cc">. </tspan><tspan class="key">Status</tspan>:<tspan class="cc"> .................... </tspan><tspan class="value">disponível p/ estágio ou júnior</tspan></tspan>
+<tspan x="492" y="314"></tspan>
+<tspan x="492" y="334"><tspan class="cc">— </tspan><tspan class="text">Contato</tspan> <tspan class="cc">————————————————————————————————————————————————————</tspan></tspan>
+<tspan x="492" y="354"><tspan class="cc">. </tspan><tspan class="key">Email</tspan>:<tspan class="cc"> ................................ </tspan><tspan class="value">vsalescode@gmail.com</tspan></tspan>
+<tspan x="492" y="374"><tspan class="cc">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="cc"> ....................................... </tspan><tspan class="value">vsalescode</tspan></tspan>
+<tspan x="492" y="394"><tspan class="cc">. </tspan><tspan class="key">Portfólio</tspan>:<tspan class="cc"> ................. </tspan><tspan class="value">portfolio-vsalescode.vercel.app</tspan></tspan>
+<tspan x="492" y="414"></tspan>
+<tspan x="492" y="434"><tspan class="cc">— </tspan><tspan class="text">GitHub Stats</tspan> <tspan class="cc">———————————————————————————————————————————————</tspan></tspan>
+<tspan x="492" y="454"><tspan class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc"> ................. </tspan><tspan class="value">15</tspan><tspan class="cc"> | </tspan><tspan class="key">Commits</tspan>:<tspan class="cc"> .............. </tspan><tspan class="value">389+</tspan></tspan>
 </text>
 </svg>
