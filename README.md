@@ -1,10 +1,11 @@
 <div align="center">
 
-# João Victor Sales
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg">
+  <img alt="João Victor Sales: cartão de perfil no estilo terminal" src="light_mode.svg">
+</picture>
 
 **Desenvolvedor Backend · Java & Spring Boot · Node.js · Sistemas em tempo real**
-
-Brasil · Disponível para vagas de backend (júnior / estágio), remoto ou híbrido
 
 <a href="https://linkedin.com/in/vsalescode"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://portfolio-vsalescode.vercel.app"><img src="https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
