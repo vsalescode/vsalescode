@@ -20,7 +20,7 @@ Desenvolvo backends: APIs REST, autenticação, pipelines de dados e funcionalid
 
 | Projeto | O que é | Stack |
 | --- | --- | --- |
-| [Mini ERP](https://github.com/vsalescode/mini-erp) | API de estoque e vendas com arquitetura hexagonal, Flyway e testes com Testcontainers (em andamento) | Java 21, Spring Boot, PostgreSQL |
+| [Mini ERP](https://github.com/vsalescode/mini-erp) | API de estoque, vendas e relatórios com arquitetura hexagonal, sem baixa duplicada nem estoque negativo em vendas simultâneas; Swagger, 95 testes com Testcontainers e CI | Java 21, Spring Boot, PostgreSQL |
 | [Nilo](https://nilovoice.vercel.app) | App desktop de voz e comunidades com tela compartilhada, em beta fechado | TypeScript, Electron, WebRTC, Socket.IO |
 | [AppyFlow](https://github.com/vsalescode/appyflow) | Encontra vagas, avalia a compatibilidade com o perfil e gera currículos em PDF | TypeScript, Next.js, Prisma, PostgreSQL |
 | [Iris](https://github.com/vsalescode/iris) | Assistente de voz para Windows com permissões por nível e memória de longo prazo | Python, FastAPI, WebSocket |
