@@ -1,51 +1,56 @@
-<div align="center">
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg">
-  <img alt="João Victor Sales: cartão de perfil no estilo terminal" src="light_mode.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="perfil/img/banner-dark.svg">
+  <img alt="João Victor Sales, desenvolvedor backend em Java e Node.js, de Pacatuba, CE. Disponível para estágio ou júnior." src="perfil/img/banner-light.svg" width="100%">
 </picture>
 
-**Desenvolvedor Backend · Java & Spring Boot · Node.js · Sistemas em tempo real**
-
-<a href="https://linkedin.com/in/vsalescode"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://portfolio-vsalescode.vercel.app"><img src="https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="mailto:vsalescode@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-
-</div>
+<p align="center">
+  <a href="https://vsalescode.pages.dev/"><b>Portfólio</b></a> ·
+  <a href="https://linkedin.com/in/vsalescode"><b>LinkedIn</b></a> ·
+  <a href="mailto:vsalescode@gmail.com"><b>E-mail</b></a>
+</p>
 
 ## Sobre mim
 
-Desenvolvo backends: APIs REST, autenticação, pipelines de dados e funcionalidades em tempo real. Minha stack principal é Java com Spring Boot, e também trabalho com TypeScript e Node.js. Estudo Engenharia de Software na UNINTER.
+Sou de Pacatuba, no Ceará, e programo desde 2020. Comecei como freelancer fazendo sites e bots para Discord, e passei um bom tempo em servidores de FiveM, cuidando das interfaces e do back-end em Lua. Um desses servidores tinha uns 80 jogadores online em média.
 
-## Projetos
+Em 2026 fiz meu primeiro estágio, na Hiwis, onde passei a trabalhar com Java, Node.js e PostgreSQL no dia a dia. Hoje curso Engenharia de Software na UNINTER.
 
-| Projeto | O que é | Stack |
-| --- | --- | --- |
-| [Mini ERP](https://github.com/vsalescode/mini-erp) | API de estoque, vendas e relatórios com arquitetura hexagonal, sem baixa duplicada nem estoque negativo em vendas simultâneas; Swagger, 95 testes com Testcontainers e CI | Java 21, Spring Boot, PostgreSQL |
-| [Nilo](https://nilovoice.vercel.app) | App desktop de voz e comunidades com tela compartilhada, em beta fechado | TypeScript, Electron, WebRTC, Socket.IO |
-| [AppyFlow](https://github.com/vsalescode/appyflow) | Encontra vagas, avalia a compatibilidade com o perfil e gera currículos em PDF | TypeScript, Next.js, Prisma, PostgreSQL |
-| [Iris](https://github.com/vsalescode/iris) | Assistente de voz para Windows com permissões por nível e memória de longo prazo | Python, FastAPI, WebSocket |
-| [API Vendas BI](https://github.com/vsalescode/api-vendas-bi) | API de vendas com consolidado mensal calculado numa view do PostgreSQL | Java 21, Spring Boot, PostgreSQL |
-| [netblame](https://github.com/vsalescode/netblame) | Descobre em que trecho a sua conexão está falhando e gera um relatório | Python |
-| [Agendador de tarefas](https://github.com/vsalescode/bff-agendador-tarefas) | Microsserviços com BFF, OpenFeign e notificação por e-mail | Java, Spring Boot, MongoDB |
+**Agora:**
 
-## Experiência
+- procurando vaga de estágio ou júnior em backend, remota ou em Fortaleza
+- fazendo os cursos de nuvem e mensageria da Javanauta
 
-**Hiwis** · Estagiário de Desenvolvimento de Software e IA · mar/2026 – ago/2026
-
-- **MAXI:** pipeline em Java que carregou cerca de 2 milhões de registros no PostgreSQL, APIs REST em Node.js e o Hub da empresa, com portal do vendedor, regras financeiras, painéis de BI e prospecção de clientes com IA.
-- **Fullcine:** portei os mais de 8 módulos do Hub para a empresa, com login que separa os dados de cada empresa.
-- **VTEX DAY:** painel 3D em React e Three.js que acompanhou a montagem de mais de 200 estandes ao vivo durante o evento.
-
-> "Durante esse período, demonstrou comprometimento, boa postura profissional e abertura para receber feedbacks, apresentando evolução na qualidade de suas entregas à medida que desenvolvia novas competências."
-> Hélder Wege, fundador da Hiwis ([recomendação no LinkedIn](https://linkedin.com/in/vsalescode))
-
-**Freelancer** · 2020 – 2025 · sites, bots para Discord, integrações com APIs e interfaces para servidores de FiveM.
+Falo português, inglês intermediário e espanhol básico.
 
 ## Stack
 
-<img src="https://skillicons.dev/icons?i=java,spring,ts,nodejs,react,nextjs,python,postgres,mongodb,docker,git&theme=dark" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="perfil/img/stack-dark.svg">
+  <img alt="Stack: Java 21, Spring Boot, Node.js, TypeScript, PostgreSQL, RabbitMQ, JUnit, Jest, Testcontainers, Docker, GitHub Actions, Prometheus e Grafana" src="perfil/img/stack-light.svg" width="100%">
+</picture>
 
-Java, Spring Boot, Node.js, TypeScript, PostgreSQL, MongoDB, Docker, JUnit, Testcontainers e GitHub Actions.
+## Experiência
 
-**Idiomas:** português (nativo), inglês (intermediário), espanhol (básico)
+**Hiwis** · estágio em Desenvolvimento de Software e IA · mar/2026 a ago/2026
+
+- **MAXI:** pipeline em Java que carregou cerca de 2 milhões de registros no PostgreSQL, APIs REST em Node.js e o Hub da empresa, com portal do vendedor, regras financeiras, painéis de BI e prospecção de clientes com IA.
+- **Fullcine:** levei os mais de 8 módulos do Hub para a empresa, com login que separa os dados de cada uma.
+- **VTEX DAY:** painel 3D em React e Three.js que acompanhou ao vivo a montagem de mais de 200 estandes.
+
+> "Durante esse período, demonstrou comprometimento, boa postura profissional e abertura para receber feedbacks, apresentando evolução na qualidade de suas entregas à medida que desenvolvia novas competências."
+> Hélder Wege, fundador da Hiwis
+
+**Freelancer** · 2020 a 2025 · sites e landing pages, bots para Discord, integrações com APIs e servidores de FiveM.
+
+## Onde estou programando
+
+- **[Integra ERP](https://github.com/vsalescode/integra-erp)**: recebe pedidos de uma loja por webhook e manda para o Mini ERP pelo RabbitMQ. *Node.js, TypeScript*
+- **[Mini ERP](https://github.com/vsalescode/mini-erp)**: API de estoque, vendas e relatórios. *Java 21, Spring Boot, PostgreSQL*
+- **[Nilo](https://nilovoice.vercel.app)**: app desktop de voz e comunidades, em beta fechado. *Electron, WebRTC*
+
+O resto está nos repositórios fixados logo abaixo.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vsalescode/vsalescode/output/cobrinha-dark.svg">
+  <img alt="Cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/vsalescode/vsalescode/output/cobrinha.svg" width="100%">
+</picture>
