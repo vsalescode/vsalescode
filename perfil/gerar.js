@@ -57,10 +57,10 @@ function banner(t, n) {
     pontos += `<circle cx="${680 + i * 34}" cy="${40 + j * 46}" r="1.4" fill="${t.grade}"/>`;
   // frases que se revezam, uma de cada vez
   const frases = [
-    "procurando estágio ou júnior em backend",
-    "estudando Engenharia de Software na UNINTER",
-    "programando desde 2020",
-    "aprendendo nuvem e mensageria",
+    "Procuro vaga de estágio ou júnior em backend.",
+    "Estudo Engenharia de Software na UNINTER.",
+    "Programo desde 2020.",
+    "Agora estou aprendendo nuvem e mensageria.",
   ];
   const ciclo = frases.length * 3;
   const revezando = frases.map((f, i) => {
@@ -70,10 +70,10 @@ function banner(t, n) {
     return `<text x="60" y="226" font-size="20" font-family="${MONO}" fill="${t.texto}" opacity="0">${esc(f)}<animate attributeName="opacity" dur="${ciclo}s" repeatCount="indefinite" keyTimes="${kt}" values="0;0;1;1;0;0"/></text>`;
   }).join("\n  ");
   const numeros = [
-    { v: "2020", r: "programando desde" },
+    { v: "2020", r: "ano em que comecei" },
     { v: String(n.repos), r: "repositórios públicos" },
-    { v: String(n.contribuicoes), r: "contribuições no ano" },
-    { v: "1", r: "estágio (Hiwis, 2026)" },
+    { v: String(n.contribuicoes), r: "contribuições no último ano" },
+    { v: "1", r: "estágio concluído (Hiwis)" },
   ];
   const cards = numeros.map((c, i) => {
     const x = 720 + (i % 2) * 220, y = 70 + Math.floor(i / 2) * 120;
@@ -95,7 +95,7 @@ function banner(t, n) {
     <circle cx="22" cy="18" r="6" fill="${t.verde}"><animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/></circle>
     <text x="38" y="23" font-size="14" fill="${t.texto}">Disponível para estágio ou júnior</text>
   </g>
-  <text x="60" y="326" font-size="14" fill="${t.suave}">Pacatuba, CE · remoto ou Fortaleza</text>
+  <text x="60" y="326" font-size="14" fill="${t.suave}">Pacatuba (CE) · vagas remotas ou em Fortaleza</text>
   ${cards}`;
   return svg(W, H, corpo, t);
 }

@@ -7,27 +7,27 @@
   <text x="60" y="180" font-size="22" fill="#6d28d9" font-weight="600">Desenvolvedor backend · Java e Node.js</text>
   <text x="60" y="226" font-size="20" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" fill="#6d28d9">&gt;</text>
   <g transform="translate(22,0)">
-  <text x="60" y="226" font-size="20" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" fill="#1f2328" opacity="0">procurando estágio ou júnior em backend<animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.0000;0.0000;0.0250;0.2250;0.2500;1.0000" values="0;0;1;1;0;0"/></text>
-  <text x="60" y="226" font-size="20" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" fill="#1f2328" opacity="0">estudando Engenharia de Software na UNINTER<animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.0000;0.2500;0.2750;0.4750;0.5000;1.0000" values="0;0;1;1;0;0"/></text>
-  <text x="60" y="226" font-size="20" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" fill="#1f2328" opacity="0">programando desde 2020<animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.0000;0.5000;0.5250;0.7250;0.7500;1.0000" values="0;0;1;1;0;0"/></text>
-  <text x="60" y="226" font-size="20" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" fill="#1f2328" opacity="0">aprendendo nuvem e mensageria<animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.0000;0.7500;0.7750;0.9750;1.0000;1.0000" values="0;0;1;1;0;0"/></text>
+  <text x="60" y="226" font-size="20" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" fill="#1f2328" opacity="0">Procuro vaga de estágio ou júnior em backend.<animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.0000;0.0000;0.0250;0.2250;0.2500;1.0000" values="0;0;1;1;0;0"/></text>
+  <text x="60" y="226" font-size="20" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" fill="#1f2328" opacity="0">Estudo Engenharia de Software na UNINTER.<animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.0000;0.2500;0.2750;0.4750;0.5000;1.0000" values="0;0;1;1;0;0"/></text>
+  <text x="60" y="226" font-size="20" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" fill="#1f2328" opacity="0">Programo desde 2020.<animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.0000;0.5000;0.5250;0.7250;0.7500;1.0000" values="0;0;1;1;0;0"/></text>
+  <text x="60" y="226" font-size="20" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" fill="#1f2328" opacity="0">Agora estou aprendendo nuvem e mensageria.<animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.0000;0.7500;0.7750;0.9750;1.0000;1.0000" values="0;0;1;1;0;0"/></text>
   </g>
   <g transform="translate(60,262)">
     <rect width="300" height="36" rx="18" fill="#ffffff" stroke="#d0d7de"/>
     <circle cx="22" cy="18" r="6" fill="#1a7f37"><animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/></circle>
     <text x="38" y="23" font-size="14" fill="#1f2328">Disponível para estágio ou júnior</text>
   </g>
-  <text x="60" y="326" font-size="14" fill="#59636e">Pacatuba, CE · remoto ou Fortaleza</text>
+  <text x="60" y="326" font-size="14" fill="#59636e">Pacatuba (CE) · vagas remotas ou em Fortaleza</text>
   <g><rect x="720" y="70" width="200" height="100" rx="14" fill="#ffffff" stroke="#d0d7de"/>
     <text x="742" y="124" font-size="34" font-weight="700" fill="#6d28d9">2020</text>
-    <text x="742" y="150" font-size="13" fill="#59636e">programando desde</text></g>
+    <text x="742" y="150" font-size="13" fill="#59636e">ano em que comecei</text></g>
   <g><rect x="940" y="70" width="200" height="100" rx="14" fill="#ffffff" stroke="#d0d7de"/>
     <text x="962" y="124" font-size="34" font-weight="700" fill="#6d28d9">15</text>
     <text x="962" y="150" font-size="13" fill="#59636e">repositórios públicos</text></g>
   <g><rect x="720" y="190" width="200" height="100" rx="14" fill="#ffffff" stroke="#d0d7de"/>
     <text x="742" y="244" font-size="34" font-weight="700" fill="#6d28d9">847</text>
-    <text x="742" y="270" font-size="13" fill="#59636e">contribuições no ano</text></g>
+    <text x="742" y="270" font-size="13" fill="#59636e">contribuições no último ano</text></g>
   <g><rect x="940" y="190" width="200" height="100" rx="14" fill="#ffffff" stroke="#d0d7de"/>
     <text x="962" y="244" font-size="34" font-weight="700" fill="#6d28d9">1</text>
-    <text x="962" y="270" font-size="13" fill="#59636e">estágio (Hiwis, 2026)</text></g>
+    <text x="962" y="270" font-size="13" fill="#59636e">estágio concluído (Hiwis)</text></g>
 </svg>
