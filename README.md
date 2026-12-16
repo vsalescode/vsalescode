@@ -8,14 +8,14 @@
   <a href="mailto:vsalescode@gmail.com"><b>E-mail</b></a>
 </p>
 
-Sou de Pacatuba, no Ceará, e programo desde 2020. Comecei como freelancer fazendo sites e bots para Discord e passei um bom tempo em servidores de FiveM, cuidando das interfaces e do backend em Lua. Um desses servidores tinha, em média, 80 jogadores online. Em 2026 fiz meu primeiro estágio, na Hiwis, onde passei a trabalhar com Java, Node.js e PostgreSQL no dia a dia. Hoje curso Engenharia de Software na UNINTER.
+Sou de Pacatuba, no Ceará, e programo desde 2020. Comecei como freelancer fazendo sites e bots para Discord e passei um bom tempo em servidores de FiveM, cuidando das interfaces e do backend em Lua. Um desses servidores tinha, em média, 140 jogadores online. Em 2026 fiz meu primeiro estágio, na Hiwis, onde passei a trabalhar com Java, Node.js e PostgreSQL no dia a dia. Hoje curso Engenharia de Software na UNINTER.
 
 Este perfil é a parte do código. A experiência, os detalhes e os prints de cada projeto estão no **[portfólio](https://vsalescode.pages.dev)**.
 
 **No momento:**
 
 - Procuro uma vaga de estágio ou júnior em backend, remota ou em Fortaleza.
-- Faço os cursos de nuvem e de mensageria da Javanauta.
+- Faço o Cloud Essentials - Knowledge Badge Readiness Path, da AWS, e os cursos de nuvem e de mensageria da Javanauta.
 
 <br>
 
