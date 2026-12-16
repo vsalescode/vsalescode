@@ -1,7 +1,6 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="perfil/img/banner-dark.svg">
-  <img alt="João Victor Sales, desenvolvedor backend em Java e Node.js, de Pacatuba (CE). Disponível para estágio ou júnior." src="perfil/img/banner-light.svg" width="100%">
-</picture>
+<a href="https://vsalescode.pages.dev">
+  <img alt="João Victor Sales, desenvolvedor backend em Java e Node.js, de Pacatuba (CE). Disponível para estágio ou júnior. Clique para ver o portfólio" src="perfil/img/banner.svg" width="100%">
+</a>
 
 <p align="center">
   <a href="https://vsalescode.pages.dev/"><b>Portfólio</b></a> ·
@@ -9,49 +8,45 @@
   <a href="mailto:vsalescode@gmail.com"><b>E-mail</b></a>
 </p>
 
-## Sobre mim
+Sou de Pacatuba, no Ceará, e programo desde 2020. Comecei como freelancer fazendo sites e bots para Discord e passei um bom tempo em servidores de FiveM, cuidando das interfaces e do backend em Lua. Um desses servidores tinha, em média, 80 jogadores online. Em 2026 fiz meu primeiro estágio, na Hiwis, onde passei a trabalhar com Java, Node.js e PostgreSQL no dia a dia. Hoje curso Engenharia de Software na UNINTER.
 
-Sou de Pacatuba, no Ceará, e programo desde 2020. Comecei como freelancer fazendo sites e bots para Discord e passei um bom tempo em servidores de FiveM, cuidando das interfaces e do backend em Lua. Um desses servidores tinha, em média, 80 jogadores online.
-
-Em 2026 fiz meu primeiro estágio, na Hiwis, onde passei a trabalhar com Java, Node.js e PostgreSQL no dia a dia. Hoje curso Engenharia de Software na UNINTER.
+Este perfil é a parte do código. A experiência, os detalhes e os prints de cada projeto estão no **[portfólio](https://vsalescode.pages.dev)**.
 
 **No momento:**
 
 - Procuro uma vaga de estágio ou júnior em backend, remota ou em Fortaleza.
 - Faço os cursos de nuvem e de mensageria da Javanauta.
 
-Falo português, inglês em nível intermediário e espanhol em nível básico.
-
-## Stack
+<br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="perfil/img/stack-dark.svg">
-  <img alt="Stack: Java 21, Spring Boot, Node.js, TypeScript, PostgreSQL, RabbitMQ, JUnit, Jest, Testcontainers, Docker, GitHub Actions, Prometheus e Grafana" src="perfil/img/stack-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="perfil/img/titulos/codigo-dark.svg">
+  <img alt="Onde está o código" src="perfil/img/titulos/codigo-light.svg" width="640">
 </picture>
 
-## Experiência
+| Repositório | O que tem lá | Stack |
+| --- | --- | --- |
+| [integra-erp](https://github.com/vsalescode/integra-erp) · *em andamento* | Webhook assinado, fila com retry e DLQ no RabbitMQ, painel no Grafana | Node.js, TypeScript, RabbitMQ |
+| [mini-erp](https://github.com/vsalescode/mini-erp) · *em andamento* | Arquitetura hexagonal, controle de concorrência no estoque e 95 testes com Testcontainers | Java 21, Spring Boot, PostgreSQL |
+| [Nilo](https://nilovoice.vercel.app) · *beta fechado* | App desktop de voz e comunidades com tela compartilhada | Electron, WebRTC, Socket.IO |
+| [appyflow](https://github.com/vsalescode/appyflow) | Busca de vagas, nota de compatibilidade e currículo em PDF gerado com IA | Next.js, Prisma, PostgreSQL |
+| [api-vendas-bi](https://github.com/vsalescode/api-vendas-bi) | Consolidado mensal calculado numa view do PostgreSQL | Java 21, Spring Boot |
+| [netblame](https://github.com/vsalescode/netblame) | Sondas em paralelo para achar onde a conexão falha | Python |
+| [bff-agendador-tarefas](https://github.com/vsalescode/bff-agendador-tarefas) | BFF e microsserviços com OpenFeign | Java, Spring Boot, MongoDB |
+| [iris](https://github.com/vsalescode/iris) | Assistente de voz para Windows com permissões por nível | Python, FastAPI |
 
-**Hiwis** · Estágio em Desenvolvimento de Software e IA · março a agosto de 2026
+<br>
 
-- **MAXI:** criei um pipeline em Java que carregou cerca de 2 milhões de registros no PostgreSQL, desenvolvi APIs REST em Node.js e trabalhei no Hub da empresa, com portal do vendedor, regras financeiras, painéis de BI e prospecção de clientes com IA.
-- **Fullcine:** adaptei os mais de oito módulos do Hub para a Fullcine, com um login que separa os dados de cada empresa.
-- **VTEX DAY:** fiz um painel 3D em React e Three.js que acompanhou ao vivo a montagem de mais de 200 estandes.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="perfil/img/titulos/stack-dark.svg">
+  <img alt="Minha stack" src="perfil/img/titulos/stack-light.svg" width="640">
+</picture>
 
-> "Durante esse período, demonstrou comprometimento, boa postura profissional e abertura para receber feedbacks, apresentando evolução na qualidade de suas entregas à medida que desenvolvia novas competências."
->
-> Hélder Wege, fundador da Hiwis
+<img src="https://skillicons.dev/icons?i=java,spring,ts,nodejs,postgres,rabbitmq,docker,githubactions,prometheus,grafana&theme=dark" />
 
-**Freelancer** · de 2020 a 2025
+Java 21, Spring Boot, Node.js, TypeScript, PostgreSQL, RabbitMQ, JUnit, Jest, Testcontainers, Docker, GitHub Actions, Prometheus e Grafana. Falo português, inglês em nível intermediário e espanhol em nível básico.
 
-Fiz sites e landing pages, bots para Discord, integrações com APIs e servidores de FiveM.
-
-## Projetos em que estou trabalhando
-
-- **[Integra ERP](https://github.com/vsalescode/integra-erp)**: recebe os pedidos de uma loja virtual por webhook e os envia ao Mini ERP pelo RabbitMQ. *Node.js e TypeScript*
-- **[Mini ERP](https://github.com/vsalescode/mini-erp)**: API de estoque, vendas e relatórios. *Java 21, Spring Boot e PostgreSQL*
-- **[Nilo](https://nilovoice.vercel.app)**: aplicativo desktop de voz e comunidades, em beta fechado. *Electron e WebRTC*
-
-Os demais projetos estão nos repositórios fixados logo abaixo.
+<br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vsalescode/vsalescode/output/cobrinha-dark.svg">
