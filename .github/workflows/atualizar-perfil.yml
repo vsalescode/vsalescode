@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "0 9 * * *" # todo dia, 6h no horário de Brasília
   workflow_dispatch: # permite rodar na mão pela aba Actions
+  push: # roda de novo quando o gerador muda (o commit da action só mexe em perfil/img, então não entra em loop)
+    branches: [main]
+    paths: [perfil/gerar.js, perfil/fontes/**, perfil/retrato-pontos.jpg]
 
 permissions:
   contents: write
