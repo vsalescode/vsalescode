@@ -33,13 +33,27 @@ const cor = {
   verde: "#6ee7b7",
 };
 
+// Soma os dias do calendário público, o mesmo que aparece no perfil ("N contributions in the last year").
+// A API não chega nesse número: sem as privadas fica abaixo e com restrictedContributionsCount fica acima.
+async function contribuicoesDoCalendario() {
+  try {
+    const html = await (await fetch(`https://github.com/users/${USUARIO}/contributions`)).text();
+    let soma = 0;
+    for (const m of html.matchAll(/>(\d+) contributions? on /g)) soma += Number(m[1]);
+    return soma > 0 ? soma : null;
+  } catch {
+    return null;
+  }
+}
+
 async function buscarNumeros() {
   const token = process.env.GITHUB_TOKEN;
-  if (!token) return { repos: "15", contribuicoes: "990" };
+  const calendario = await contribuicoesDoCalendario();
+  if (!token) return { repos: "16", contribuicoes: String(calendario ?? 991) };
   const query = `query($login: String!) {
     user(login: $login) {
       repositories(ownerAffiliations: OWNER, privacy: PUBLIC) { totalCount }
-      contributionsCollection { restrictedContributionsCount contributionCalendar { totalContributions } }
+      contributionsCollection { contributionCalendar { totalContributions } }
     }
   }`;
   const resposta = await fetch("https://api.github.com/graphql", {
@@ -51,12 +65,7 @@ async function buscarNumeros() {
   if (errors) throw new Error(JSON.stringify(errors));
   return {
     repos: String(data.user.repositories.totalCount),
-    // O perfil do GitHub soma as contribuições privadas (quando estão visíveis); o token da action
-    // não enxerga essas, então elas vêm à parte em restrictedContributionsCount.
-    contribuicoes: String(
-      data.user.contributionsCollection.contributionCalendar.totalContributions +
-        data.user.contributionsCollection.restrictedContributionsCount,
-    ),
+    contribuicoes: String(calendario ?? data.user.contributionsCollection.contributionCalendar.totalContributions),
   };
 }
 
