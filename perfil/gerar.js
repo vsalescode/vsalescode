@@ -18,24 +18,24 @@ const fontesTitulo = `
 .m { font-family: Consolas, "Courier New", monospace; }`;
 const fontes = `
 @font-face { font-family: "Sofia"; font-weight: 800; src: url(data:font/woff2;base64,${b64("fontes/sofia-sans-extra-condensed.woff2")}) format("woff2"); }
-@font-face { font-family: "Geist"; font-weight: 100 900; src: url(data:font/woff2;base64,${b64("fontes/geist.woff2")}) format("woff2"); }
-@font-face { font-family: "GeistMono"; font-weight: 100 900; src: url(data:font/woff2;base64,${b64("fontes/geist-mono.woff2")}) format("woff2"); }
+@font-face { font-family: "Plex"; font-weight: 100 700; src: url(data:font/woff2;base64,${b64("fontes/ibm-plex-sans.woff2")}) format("woff2"); }
+@font-face { font-family: "PlexMono"; font-weight: 400; src: url(data:font/woff2;base64,${b64("fontes/ibm-plex-mono.woff2")}) format("woff2"); }
 .d { font-family: "Sofia", "Arial Narrow", Impact, sans-serif; font-weight: 800; text-transform: uppercase; }
-.s { font-family: "Geist", "Segoe UI", Arial, sans-serif; }
-.m { font-family: "GeistMono", Consolas, monospace; }`;
+.s { font-family: "Plex", "Segoe UI", Arial, sans-serif; }
+.m { font-family: "PlexMono", Consolas, monospace; }`;
 
 const cor = {
   fundo: "#03051a",
   linha: "#1b2448",
   ink: "#eef3fb",
-  mute: "#9aa6c4",
+  mute: "#a3aecb",
   turquesa: "#2fc4c0",
   verde: "#6ee7b7",
 };
 
 async function buscarNumeros() {
   const token = process.env.GITHUB_TOKEN;
-  if (!token) return { repos: "15", contribuicoes: "847" };
+  if (!token) return { repos: "15", contribuicoes: "919" };
   const query = `query($login: String!) {
     user(login: $login) {
       repositories(ownerAffiliations: OWNER, privacy: PUBLIC) { totalCount }
@@ -100,30 +100,27 @@ function banner(numeros) {
   <text x="48" y="${H - 20}" class="s" font-size="15" fill="${cor.mute}">repositórios públicos</text>
   <text x="290" y="${H - 46}" class="d" font-size="52" fill="${cor.turquesa}">${esc(numeros.contribuicoes)}</text>
   <text x="290" y="${H - 20}" class="s" font-size="15" fill="${cor.mute}">contribuições no último ano</text>
-  <text x="${W - 48}" y="${H - 46}" class="d" font-size="40" fill="${cor.ink}" text-anchor="end">Ver o portfólio <tspan fill="${cor.turquesa}">→</tspan></text>
+  <text x="${W - 94}" y="${H - 46}" class="d" font-size="40" fill="${cor.ink}" text-anchor="end">Ver o portfólio</text>
+  <path d="M${W - 82} ${H - 48} L${W - 54} ${H - 76} M${W - 78} ${H - 76} L${W - 54} ${H - 76} L${W - 54} ${H - 52}" fill="none" stroke="${cor.turquesa}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="${W - 48}" y="${H - 20}" class="s" font-size="15" fill="${cor.mute}" text-anchor="end">experiência, projetos e prints</text>
 </g>
 </svg>
 `;
 }
 
-// Título de seção como no portfólio: "(01)" pequeno e o título gigante, última palavra em turquesa
+// Título de seção como no portfólio: só o título gigante na letra condensada
 const titulos = [
-  { arquivo: "codigo", num: "01", texto: "Onde está o código" },
-  { arquivo: "stack", num: "02", texto: "Minha stack" },
+  { arquivo: "codigo", texto: "Onde está o código" },
+  { arquivo: "stack", texto: "Minha stack" },
 ];
 const temas = {
-  dark: { ink: cor.ink, destaque: cor.turquesa, mute: cor.mute },
-  light: { ink: "#03051a", destaque: "#138a8f", mute: "#4b5675" },
+  dark: { ink: cor.ink },
+  light: { ink: "#03051a" },
 };
-function titulo({ num, texto }, t) {
-  const palavras = texto.split(" ");
-  const ultima = palavras.pop();
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="124" viewBox="0 0 900 124">
+function titulo({ texto }, t) {
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="100" viewBox="0 0 900 100">
 <style>${fontesTitulo}</style>
-<circle cx="5" cy="22" r="3.5" fill="${t.destaque}"/>
-<text x="18" y="27" class="m" font-size="14" fill="${t.mute}" letter-spacing="3">(${num})</text>
-<text x="0" y="112" class="d" font-size="92" fill="${t.ink}">${esc(palavras.join(" "))} <tspan fill="${t.destaque}">${esc(ultima)}</tspan></text>
+<text x="0" y="88" class="d" font-size="92" fill="${t.ink}">${esc(texto)}</text>
 </svg>
 `;
 }
