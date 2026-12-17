@@ -35,11 +35,11 @@ const cor = {
 
 async function buscarNumeros() {
   const token = process.env.GITHUB_TOKEN;
-  if (!token) return { repos: "15", contribuicoes: "919" };
+  if (!token) return { repos: "15", contribuicoes: "990" };
   const query = `query($login: String!) {
     user(login: $login) {
       repositories(ownerAffiliations: OWNER, privacy: PUBLIC) { totalCount }
-      contributionsCollection { contributionCalendar { totalContributions } }
+      contributionsCollection { restrictedContributionsCount contributionCalendar { totalContributions } }
     }
   }`;
   const resposta = await fetch("https://api.github.com/graphql", {
@@ -51,7 +51,12 @@ async function buscarNumeros() {
   if (errors) throw new Error(JSON.stringify(errors));
   return {
     repos: String(data.user.repositories.totalCount),
-    contribuicoes: String(data.user.contributionsCollection.contributionCalendar.totalContributions),
+    // O perfil do GitHub soma as contribuições privadas (quando estão visíveis); o token da action
+    // não enxerga essas, então elas vêm à parte em restrictedContributionsCount.
+    contribuicoes: String(
+      data.user.contributionsCollection.contributionCalendar.totalContributions +
+        data.user.contributionsCollection.restrictedContributionsCount,
+    ),
   };
 }
 
