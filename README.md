@@ -16,7 +16,7 @@ Este perfil é a parte do código. A experiência, os detalhes e os prints de ca
 
 **No momento:**
 
-- Procuro uma vaga de estágio ou júnior em backend, remota ou presencial/híbrida em Fortaleza.
+- Procuro uma vaga de estágio ou júnior em backend, remota (de qualquer lugar do Brasil) ou presencial/híbrida em Fortaleza.
 - Estudo nuvem: o Cloud Essentials da AWS e os cursos de Spring Boot, React, nuvem e mensageria da Javanauta.
 
 <br>
