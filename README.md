@@ -10,9 +10,10 @@
 
 Sou de Pacatuba, no Ceará, e programo desde 2020. Comecei como freelancer fazendo sites e bots para Discord e passei um bom tempo em servidores de FiveM, cuidando das interfaces e do backend em Lua. Um desses servidores tinha média de mais de 120 usuários simultâneos.
 
-Em 2026 fiz meu primeiro estágio, na Hiwis, uma consultoria com vários clientes. Entrei junto com outro estagiário, quando já não havia um desenvolvedor responsável, e nós dois assumimos os projetos, com Java, Node.js e PostgreSQL. Alguns resultados:
+Em 2026 fiz meu primeiro estágio, na Hiwis, uma consultoria com vários clientes. Entrei junto com outro estagiário, quando já não havia um desenvolvedor responsável, e dividimos os clientes entre nós dois. Fiquei como único responsável pelos projetos de três deles (MAXI, Fullcine e VTEX), com Java, Node.js e PostgreSQL. Alguns resultados:
 
 - Automatizei em Java a carga diária de cerca de 2 milhões de registros do DRE, que antes era montada em planilhas.
+- Construí o módulo de DRE gerencial, com mais de 80 regras de de-para, comparação com o ano anterior e log de auditoria que permite reverter alterações.
 - Reduzi de 30 a 40 segundos para poucos segundos o carregamento de painéis, otimizando as consultas SQL.
 - Criei o Radar Comercial, que trouxe mais de 100 leads na primeira busca e de 10 a 15 por dia depois, pontuados por IA.
 - Fiz a planta 3D que acompanhou a montagem de mais de 200 estandes no VTEX DAY 2026.
