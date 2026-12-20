@@ -8,9 +8,16 @@
   <a href="mailto:vsalescode@gmail.com"><b>E-mail</b></a>
 </p>
 
-Sou de Pacatuba, no Ceará, e programo desde 2020. Comecei como freelancer fazendo sites e bots para Discord e passei um bom tempo em servidores de FiveM, cuidando das interfaces e do backend em Lua. Um desses servidores tinha mais de 120 usuários simultâneos.
+Sou de Pacatuba, no Ceará, e programo desde 2020. Comecei como freelancer fazendo sites e bots para Discord e passei um bom tempo em servidores de FiveM, cuidando das interfaces e do backend em Lua. Um desses servidores tinha média de mais de 120 usuários simultâneos.
 
-Em 2026 fiz meu primeiro estágio, na Hiwis, com Java, Node.js e PostgreSQL. Lá criei em Java a importação de 2 milhões de registros que alimenta o DRE de um hub de gestão e deixei esse hub multiempresa. Desde dezembro tenho um sistema em produção para uma confeitaria, usado pela dona e por quatro vendedores. Curso Engenharia de Software na UNINTER.
+Em 2026 fiz meu primeiro estágio, na Hiwis, uma consultoria com vários clientes. Entrei junto com outro estagiário, quando já não havia um desenvolvedor responsável, e nós dois assumimos os projetos, com Java, Node.js e PostgreSQL. Alguns resultados:
+
+- Automatizei em Java a carga diária de cerca de 2 milhões de registros do DRE, que antes era montada em planilhas.
+- Reduzi de 30 a 40 segundos para poucos segundos o carregamento de painéis, otimizando as consultas SQL.
+- Criei o Radar Comercial, que trouxe mais de 100 leads na primeira busca e de 10 a 15 por dia depois, pontuados por IA.
+- Fiz a planta 3D que acompanhou a montagem de mais de 200 estandes no VTEX DAY 2026.
+
+Desde dezembro tenho um sistema em produção para uma confeitaria, usado pela dona e por quatro vendedores. Curso Engenharia de Software na UNINTER.
 
 Este perfil é a parte do código. A experiência, os detalhes e os prints de cada projeto estão no **[portfólio](https://vsalescode.pages.dev)**.
 
