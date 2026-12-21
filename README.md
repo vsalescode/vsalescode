@@ -12,7 +12,7 @@ Sou de Pacatuba, no Ceará, e programo desde 2020. Comecei como freelancer fazen
 
 Em 2026 fiz meu primeiro estágio, na Hiwis, uma consultoria com vários clientes. Entrei junto com outro estagiário, quando já não havia um desenvolvedor responsável, e dividimos os clientes entre nós dois. Fiquei como único responsável pelos projetos de três deles (MAXI, Fullcine e VTEX), com Java, Node.js e PostgreSQL. Alguns resultados:
 
-- Automatizei em Java a carga diária de cerca de 2 milhões de registros do DRE, que antes era montada em planilhas.
+- Automatizei em Java a carga diária de cerca de 2 milhões de registros do DRE, que a equipe extraía à mão todos os dias.
 - Construí o módulo de DRE gerencial, com mais de 80 regras de de-para, comparação com o ano anterior e log de auditoria que permite reverter alterações.
 - Reduzi de 30 a 40 segundos para poucos segundos o carregamento de painéis, otimizando as consultas SQL.
 - Criei o Radar Comercial, que trouxe mais de 100 leads na primeira busca e de 10 a 15 por dia depois, pontuados por IA.
