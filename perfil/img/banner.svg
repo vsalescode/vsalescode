@@ -42,7 +42,7 @@
   <line x1="48" y1="456" x2="1152" y2="456" stroke="#1b2448"/>
   <text x="48" y="514" class="d" font-size="52" fill="#2fc4c0">16</text>
   <text x="48" y="540" class="s" font-size="15" fill="#a3aecb">repositórios públicos</text>
-  <text x="290" y="514" class="d" font-size="52" fill="#2fc4c0">1038</text>
+  <text x="290" y="514" class="d" font-size="52" fill="#2fc4c0">1103</text>
   <text x="290" y="540" class="s" font-size="15" fill="#a3aecb">contribuições no último ano</text>
   <text x="1106" y="514" class="d" font-size="40" fill="#eef3fb" text-anchor="end">Ver o portfólio</text>
   <path d="M1118 512 L1146 484 M1122 484 L1146 484 L1146 508" fill="none" stroke="#2fc4c0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
