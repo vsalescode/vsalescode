@@ -12,7 +12,7 @@ Sou de Pacatuba, no Ceará, e programo desde 2020. Comecei como freelancer fazen
 
 Em 2026 fiz meu primeiro estágio, na Hiwis, uma consultoria com vários clientes. Entrei junto com outro estagiário, quando já não havia um desenvolvedor responsável, e dividimos os clientes entre nós dois. Fiquei como único responsável pelos projetos de três deles (MAXI, Fullcine e VTEX), com Java, Node.js e PostgreSQL. Alguns resultados:
 
-- Automatizei em Java a carga diária de cerca de 2 milhões de registros do DRE, que a equipe extraía à mão todos os dias.
+- Automatizei em Java a carga diária de cerca de 2 milhões de registros do DRE, que a equipe extraía à mão numa planilha e enviava todo dia.
 - Construí o módulo de DRE gerencial, com mais de 80 regras de de-para, comparação com o ano anterior e log de auditoria que permite reverter alterações.
 - Reduzi de 30 a 40 segundos para poucos segundos o carregamento de painéis, otimizando as consultas SQL.
 - Criei o Radar Comercial, que trouxe mais de 100 leads na primeira busca e de 10 a 15 por dia depois, pontuados por IA.
@@ -38,7 +38,7 @@ Este perfil é a parte do código. A experiência, os detalhes e os prints de ca
 | --- | --- | --- |
 | [mini-erp](https://github.com/vsalescode/mini-erp) | Arquitetura hexagonal, estoque que nunca fica negativo com vendas simultâneas e 95 testes com Testcontainers | Java 21, Spring Boot, PostgreSQL |
 | Sistema de Gestão para Confeitaria · *código privado* | Sistema de um cliente, no ar desde 10/12/2026. Na primeira semana, quatro vendedores registraram 83 vendas para 60 clientes | React, TypeScript, Supabase, PostgreSQL |
-| [prumo](https://github.com/vsalescode/prumo) · [no ar](https://prumodeps.pages.dev) | Nota para as dependências de um pom.xml ou package.json, com quatro serviços consultados em paralelo, retry e circuit breaker | Java 21, Spring Boot, Resilience4j, React |
+| [prumo](https://github.com/vsalescode/prumo) · [no ar](https://prumodeps.pages.dev) | Nota para as dependências de um pom.xml ou package.json, com quatro serviços consultados em paralelo, retry e circuit breaker, e alertas de pacotes maliciosos no npm, no Maven e no PyPI | Java 21, Spring Boot, Resilience4j, React |
 | [integra-erp](https://github.com/vsalescode/integra-erp) | Webhook assinado, fila com retry e DLQ no RabbitMQ e painel no Grafana. Registra as vendas no Mini ERP | Node.js, TypeScript, RabbitMQ |
 | [appyflow](https://github.com/vsalescode/appyflow) · *em desenvolvimento* | Busca de vagas, nota de compatibilidade e currículo em PDF gerado com IA | Next.js, Prisma, PostgreSQL |
 | [netblame](https://github.com/vsalescode/netblame) | Sondas em paralelo para achar onde a conexão falha | Python |
