@@ -38,7 +38,7 @@ Este perfil é a parte do código. A experiência, os detalhes e os prints de ca
 | --- | --- | --- |
 | [mini-erp](https://github.com/vsalescode/mini-erp) | Arquitetura hexagonal, estoque que nunca fica negativo com vendas simultâneas e 95 testes com Testcontainers | Java 21, Spring Boot, PostgreSQL |
 | Sistema de Gestão para Confeitaria · *código privado* | Sistema de um cliente, no ar desde 10/12/2026. Na primeira semana, quatro vendedores registraram 83 vendas para 60 clientes | React, TypeScript, Supabase, PostgreSQL |
-| [prumo](https://github.com/vsalescode/prumo) · [no ar](https://prumodeps.pages.dev) | Nota para as dependências de um pom.xml ou package.json, com quatro serviços consultados em paralelo, retry e circuit breaker, e alertas de pacotes maliciosos no npm, no Maven e no PyPI | Java 21, Spring Boot, Resilience4j, React |
+| [prumo](https://github.com/vsalescode/prumo) · [no ar](https://prumodeps.pages.dev) | Nota para as dependências de um pom.xml ou package.json, com quatro serviços consultados em paralelo, retry e circuit breaker, alertas de pacotes maliciosos no npm, no Maven e no PyPI, checagem de pacotes sugeridos por IA e uma skill para o Claude Code | Java 21, Spring Boot, Resilience4j, React |
 | [integra-erp](https://github.com/vsalescode/integra-erp) | Webhook assinado, fila com retry e DLQ no RabbitMQ e painel no Grafana. Registra as vendas no Mini ERP | Node.js, TypeScript, RabbitMQ |
 | [appyflow](https://github.com/vsalescode/appyflow) · *em desenvolvimento* | Busca de vagas, nota de compatibilidade e currículo em PDF gerado com IA | Next.js, Prisma, PostgreSQL |
 | [netblame](https://github.com/vsalescode/netblame) | Sondas em paralelo para achar onde a conexão falha | Python |
