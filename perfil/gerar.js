@@ -102,9 +102,8 @@ function banner(numeros) {
   <text x="${x}" y="468" font-size="16" fill="${cor.mute}">repositórios públicos</text>
   <text x="${x + 240}" y="440" font-size="40" font-weight="800" fill="${cor.ink}">${esc(numeros.contribuicoes)}</text>
   <text x="${x + 240}" y="468" font-size="16" fill="${cor.mute}">contribuições em 12 meses</text>
-  <text x="${W - 84}" y="434" font-size="24" font-weight="800" fill="${cor.verde}" text-anchor="end">Ver o portfólio</text>
-  <path d="M${W - 72} 434 L${W - 52} 414 M${W - 68} 414 L${W - 52} 414 L${W - 52} 430" fill="none" stroke="${cor.verde}" stroke-width="3.4" stroke-linecap="square"/>
-  <text x="${W - 48}" y="468" font-size="16" fill="${cor.mute}" text-anchor="end">vsalescode.pages.dev</text>
+  <text x="${W - 84}" y="440" font-size="26" font-weight="800" fill="${cor.verde}" text-anchor="end">Ver o portfólio</text>
+  <path d="M${W - 72} 440 L${W - 52} 420 M${W - 68} 420 L${W - 52} 420 L${W - 52} 436" fill="none" stroke="${cor.verde}" stroke-width="3.4" stroke-linecap="square"/>
 </g>
 </svg>
 `;
