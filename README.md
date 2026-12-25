@@ -25,7 +25,7 @@ Este perfil é a parte do código. A experiência, os detalhes e os prints de ca
 **No momento:**
 
 - Procuro uma vaga de estágio ou júnior em backend, remota (de qualquer lugar do Brasil) ou presencial/híbrida em Fortaleza.
-- Estudo nuvem: o Cloud Essentials da AWS e os cursos de Spring Boot, React, nuvem e mensageria da Javanauta.
+- Faço os cursos de Spring Boot, React, nuvem e mensageria da Javanauta.
 
 <br>
 
@@ -57,6 +57,21 @@ Este perfil é a parte do código. A experiência, os detalhes e os prints de ca
 <img src="https://skillicons.dev/icons?i=java,spring,ts,nodejs,postgres,rabbitmq,docker,githubactions,prometheus,grafana,react&theme=dark" />
 
 Java 21, Spring Boot, Node.js, TypeScript, PostgreSQL, RabbitMQ, JUnit, Jest, Testcontainers, Playwright, k6, Docker, GitHub Actions, Prometheus e Grafana. No front uso React com TypeScript. Falo português, inglês em nível intermediário e espanhol em nível básico.
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="perfil/img/titulos/certificacoes-dark.svg">
+  <img alt="Certificações" src="perfil/img/titulos/certificacoes-light.svg" width="640">
+</picture>
+
+<a href="https://www.credly.com/badges/59aac36e-9be2-4302-8f1a-9922c7da5a2f/public_url"><img align="right" alt="Badge AWS Knowledge: Cloud Essentials" src="perfil/img/badges/aws-cloud-essentials.png" width="130"></a>
+
+- [AWS Cloud Essentials](https://www.credly.com/badges/59aac36e-9be2-4302-8f1a-9922c7da5a2f/public_url) (AWS, dez/2026): badge de conhecimento e os 10 cursos da trilha, com EC2, S3, VPC, IAM e CloudFront.
+- [Fundamentos do GitHub](https://www.datacamp.com/statement-of-accomplishment/track/825b55dff4a2132a7aa85174f36305f4546814f8) (DataCamp, dez/2026): trilha de 4 cursos de Git e GitHub.
+- Banco de Dados e Metodologias Ágeis (Javanauta, 2026).
+
+Os links de cada certificado estão na [aba de certificações do portfólio](https://vsalescode.pages.dev/#certificacoes).
 
 <br>
 
