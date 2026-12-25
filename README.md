@@ -1,5 +1,5 @@
 <a href="https://vsalescode.pages.dev">
-  <img alt="João Victor Sales, desenvolvedor backend em Java e Node.js, de Pacatuba (CE). Disponível para estágio ou júnior. Clique para ver o portfólio" src="perfil/img/banner.svg" width="100%">
+  <img alt="João Victor Sales, desenvolvedor backend em Java e Node.js, de Pacatuba (CE). Disponível para estágio ou júnior. Clique para ver o portfólio" src="perfil/img/banner.svg?v=2" width="100%">
 </a>
 
 <p align="center">
