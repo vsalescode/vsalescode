@@ -15,7 +15,7 @@ Em 2026 fiz meu primeiro estágio, na Hiwis, uma consultoria com vários cliente
 - Construí os módulos do hub da MAXI, o sistema interno do comercial e do financeiro, como o Radar Comercial, a análise de equipamentos e o DRE.
 - Automatizei em Java a carga diária de cerca de 2 milhões de registros que a equipe extraía do sistema de origem e jogava à mão numa ferramenta para analisar. Agora os dados chegam ao PostgreSQL toda manhã, prontos para uso.
 - Construí o módulo de DRE gerencial, com mais de 80 regras de de-para, comparação com o ano anterior e log de auditoria que permite reverter alterações.
-- Reduzi de 30 a 40 segundos para poucos segundos o carregamento de painéis, com índices e cache nas consultas SQL.
+- Reduzi de 30 a 40 segundos para 1,5 segundo o carregamento de painéis, com índices e cache nas consultas SQL.
 - Criei o Radar Comercial, que trouxe mais de 100 leads na primeira busca e de 10 a 15 por dia depois, pontuados por IA.
 - Transformei a planta 2D do VTEX DAY 2026 num painel 3D que acompanhou a montagem de mais de 200 estandes.
 
