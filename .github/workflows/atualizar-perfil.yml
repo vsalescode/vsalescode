@@ -2,7 +2,7 @@ name: Atualizar imagens do perfil
 
 on:
   schedule:
-    - cron: "0 9 * * *" # todo dia, 6h no horário de Brasília
+    - cron: "0 */6 * * *" # a cada 6 horas (3h, 9h, 15h e 21h no horário de Brasília)
   workflow_dispatch: # permite rodar na mão pela aba Actions
   push: # roda de novo quando o gerador muda (o commit da action só mexe em perfil/img, então não entra em loop)
     branches: [main]
