@@ -92,7 +92,7 @@ function banner(numeros) {
   <text x="${x}" y="${166 + 0.92 * logo}" font-size="${logo}" font-weight="800" letter-spacing="${-0.05 * logo}" fill="${cor.ink}">sales</text>
   <rect x="${fimSales}" y="${166 + 0.92 * logo - 0.2 * logo}" width="${0.2 * logo}" height="${0.2 * logo}" rx="3" fill="${cor.verde}"/>
 
-  <text x="${x}" y="300" font-size="28" fill="${cor.ink2}">Desenvolvedor Backend</text>
+  <text x="${x}" y="300" font-size="28" fill="${cor.ink2}">Desenvolvedor Full Stack</text>
   <circle cx="${x + 7}" cy="336" r="7" fill="${cor.vivo}"/>
   <text x="${x + 24}" y="343" font-size="20" font-weight="800" fill="${cor.verde}">Disponível · estágio ou júnior</text>
 

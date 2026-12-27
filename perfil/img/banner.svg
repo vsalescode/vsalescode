@@ -18,7 +18,7 @@ text { font-family: "JB", Consolas, "Courier New", monospace; }</style>
   <text x="460" y="243.28" font-size="84" font-weight="800" letter-spacing="-4.2" fill="#1b2333">sales</text>
   <rect x="694.36" y="226.48" width="16.8" height="16.8" rx="3" fill="#0f766e"/>
 
-  <text x="460" y="300" font-size="28" fill="#2c3546">Desenvolvedor Backend</text>
+  <text x="460" y="300" font-size="28" fill="#2c3546">Desenvolvedor Full Stack</text>
   <circle cx="467" cy="336" r="7" fill="#16a34a"/>
   <text x="484" y="343" font-size="20" font-weight="800" fill="#0f766e">Disponível · estágio ou júnior</text>
 
@@ -26,7 +26,7 @@ text { font-family: "JB", Consolas, "Courier New", monospace; }</style>
   <line x1="460" y1="384" x2="1152" y2="384" stroke="#ddd7cb" stroke-width="2"/>
   <text x="460" y="440" font-size="40" font-weight="800" fill="#1b2333">16</text>
   <text x="460" y="468" font-size="16" fill="#545c6c">repositórios públicos</text>
-  <text x="700" y="440" font-size="40" font-weight="800" fill="#1b2333">1417</text>
+  <text x="700" y="440" font-size="40" font-weight="800" fill="#1b2333">1418</text>
   <text x="700" y="468" font-size="16" fill="#545c6c">contribuições em 12 meses</text>
   <text x="1116" y="440" font-size="26" font-weight="800" fill="#0f766e" text-anchor="end">Ver o portfólio</text>
   <path d="M1128 440 L1148 420 M1132 420 L1148 420 L1148 436" fill="none" stroke="#0f766e" stroke-width="3.4" stroke-linecap="square"/>

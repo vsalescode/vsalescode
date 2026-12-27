@@ -1,5 +1,5 @@
 <a href="https://vsalescode.pages.dev">
-  <img alt="João Victor Sales, desenvolvedor backend em Java e Node.js, de Pacatuba (CE). Disponível para estágio ou júnior. Clique para ver o portfólio" src="perfil/img/banner.svg?v=2" width="100%">
+  <img alt="João Victor Sales, desenvolvedor full stack em Java, Node.js e React, de Pacatuba (CE). Disponível para estágio ou júnior. Clique para ver o portfólio" src="perfil/img/banner.svg?v=2" width="100%">
 </a>
 
 <p align="center">
@@ -25,7 +25,7 @@ Este perfil é a parte do código. A experiência, os detalhes e os prints de ca
 
 **No momento:**
 
-- Procuro uma vaga de estágio ou júnior em backend, remota (de qualquer lugar do Brasil) ou presencial/híbrida em Fortaleza.
+- Procuro uma vaga de estágio ou júnior como full stack ou backend, remota (de qualquer lugar do Brasil) ou presencial/híbrida em Fortaleza.
 - Faço os cursos de Spring Boot, React, nuvem e mensageria da Javanauta.
 
 <br>
